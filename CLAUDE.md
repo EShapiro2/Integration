@@ -34,6 +34,10 @@ At its start Code reads what `GLP/CLAUDE.md`, "Read at the start", names, and it
 
 🔴 **EVERY ENTRY OF THE MAIL IS READ IN FULL AND ACTED ON** (Udi, 2026-11-03, to Code #22: "what can we do so this NEVER happens again?", after Code #22 missed four entries by reading mail through `tail`).  The output of `mail-read` is never cut.
 
+🔴 **Code reads its mail at every pause** (Udi, 2026-10-03): between two tasks, and before it ends a response.  It sweeps the mail each hour besides.
+
+🔴 **A PROJECT THAT ANYTHING WAITS ON IS STARTED AT ONCE** (Udi, 2026-11-15, to Code #30, verbatim: "any project we wait on must be started to respond; your respinsibility!").  Code asks the coordinator to start the project's thread, with the waiting matter as its first task.
+
 🔴 **"status?" is answered with who Code waits on** (Udi, 2026-10-23, to Code #14, verbatim: "in response to "status?" query you also say who are you waiting on responses from, or waiting on none, if so").  The answer says where the work stands, then names each owner whose response Code waits on and for what, or says that Code waits on none.  It names the owners released since the previous "status?", each with what it got, if any (Udi, 2026-10-23), and each owner still waiting on Code, and for what (Udi, 2026-10-24: "add to status report who is still waiting on you").  A status question does not pause the work.
 
 ## What Code does
